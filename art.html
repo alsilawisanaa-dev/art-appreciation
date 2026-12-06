@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفن وتقديره</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #f7e8ff, #ffe5f1, #eee1ff);
+    color: #24152d;
+    line-height: 2;
+}
+
+header {
+    background: linear-gradient(135deg, #c89be8, #f4b6d2, #29202f);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+    text-shadow: 2px 3px 5px #44334d;
+}
+
+header p {
+    font-size: 19px;
+}
+
+nav {
+    background: #302337;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f5afd4;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px #bda3c7;
+}
+
+h2 {
+    color: #9254ae;
+    border-right: 6px solid #e9a7cb;
+    padding-right: 12px;
+}
+
+h3 {
+    color: #a65c96;
+}
+
+p {
+    font-size: 17px;
+}
+
+.main-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-top: 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 5px 15px #c18acb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+    overflow: hidden;
+}
+
+th {
+    background: #bd8bd2;
+    color: white;
+}
+
+td, th {
+    border: 1px solid #dfc5e8;
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background: #f9eaf5;
+}
+
+tr:nth-child(odd) {
+    background: #f2eaff;
+}
+
+ul li {
+    margin: 10px;
+}
+
+.highlight {
+    background: #f5d9ed;
+    border-right: 5px solid #a45bb3;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+button {
+    background: #a66abb;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #302337;
+}
+
+footer {
+    background: #302337;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer span {
+    color: #f4b6d2;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎨 الفن وتقديره</h1>
+    <p>الفن لغة الجمال، ونافذة الإنسان للتعبير عن أفكاره ومشاعره</p>
+</header>
+
+<nav>
+    <a href="#about">عن الفن</a>
+    <a href="#importance">أهميته</a>
+    <a href="#types">أنواعه</a>
+    <a href="#gallery">معرض الصور</a>
+    <a href="#table">الجدول</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+    <h2>ما هو الفن؟</h2>
+    <p>
+    الفن هو وسيلة إبداعية يستخدمها الإنسان للتعبير عن أفكاره
+    ومشاعره ورؤيته للعالم من حوله. وهو ليس مجرد رسومات أو ألوان،
+    بل عالم واسع يجمع بين الخيال والجمال والثقافة والإبداع.
+    </p>
+
+    <p>
+    منذ العصور القديمة، استخدم الإنسان الفن لتوثيق حياته
+    والتعبير عن حضارته، وأصبح الفن جزءاً مهماً من تاريخ الشعوب
+    وهويتها الثقافية.
+    </p>
+
+    <img class="main-image"
+    src="https://images.unsplash.com/photo-1513364776144-60967b0f800f"
+    alt="لوحة فنية وألوان وفرش رسم">
+</section>
+
+<section id="importance">
+    <h2>أهمية الفن في حياتنا</h2>
+    <p>
+    للفن دور كبير في بناء المجتمعات وتطوير الإنسان، فهو يمنحنا
+    فرصة لرؤية العالم بطريقة مختلفة، ويساعدنا على فهم الثقافات
+    والتواصل مع الآخرين.
+    </p>
+
+    <div class="highlight">
+    الفن ليس ترفاً فقط، بل هو جزء من هوية الإنسان
+    ووسيلة للتعبير عن الجمال والحرية والإبداع.
+    </div>
+
+    <h3>من فوائد الفن:</h3>
+    <ul>
+        <li>تنمية الخيال والتفكير الإبداعي.</li>
+        <li>التعبير عن المشاعر والأفكار.</li>
+        <li>الحفاظ على التراث والثقافة.</li>
+        <li>نشر الجمال والذوق الرفيع.</li>
+        <li>تعزيز التواصل بين الشعوب.</li>
+        <li>اكتشاف المواهب والقدرات المختلفة.</li>
+    </ul>
+</section>
+
+<section id="types">
+    <h2>أنواع الفنون</h2>
+    <p>
+    تتعدد أشكال الفن وتختلف طرق التعبير فيه، ولكل نوع
+    طابعه الخاص الذي يميزه عن غيره.
+    </p>
+
+    <h3>1- الفن التشكيلي</h3>
+    <p>يشمل الرسم والنحت والتصميم وتنسيق الألوان، ويعتمد على تشكيل العناصر بصرياً.</p>
+
+    <h3>2- الفن الموسيقي</h3>
+    <p>يعتمد على الأصوات والإيقاعات والألحان للتعبير عن المشاعر والأفكار.</p>
+
+    <h3>3- الفن الأدبي</h3>
+    <p>يشمل الشعر والقصص والروايات، ويستخدم الكلمات لصناعة عوالم جميلة ومؤثرة.</p>
+
+    <h3>4- فن العمارة</h3>
+    <p>يجمع بين الجمال والتصميم والوظيفة في بناء المباني والمساحات.</p>
+
+    <h3>5- فن التصوير الفوتوغرافي</h3>
+    <p>يوثق اللحظات والمشاهد من خلال الصور ويحول التفاصيل اليومية إلى أعمال فنية.</p>
+</section>
+
+<section id="gallery">
+    <h2>معرض الصور الفنية</h2>
+    <p>تأمل بعض مظاهر الإبداع والجمال في عالم الفن.</p>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262" alt="لوحة فنية ملونة">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f" alt="أدوات الرسم">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5" alt="لوحة فنية">
+        <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968" alt="أعمال فنية">
+    </div>
+</section>
+
+<section id="table">
+    <h2>جدول أنواع الفنون وخصائصها</h2>
+
+    <table>
+        <tr>
+            <th>نوع الفن</th>
+            <th>أدواته</th>
+            <th>هدفه</th>
+        </tr>
+
+        <tr>
+            <td>الرسم</td>
+            <td>الألوان والفرش</td>
+            <td>التعبير البصري</td>
+        </tr>
+
+        <tr>
+            <td>الموسيقى</td>
+            <td>الآلات الموسيقية</td>
+            <td>التعبير بالصوت</td>
+        </tr>
+
+        <tr>
+            <td>الأدب</td>
+            <td>الكلمات واللغة</td>
+            <td>نقل الأفكار والمشاعر</td>
+        </tr>
+
+        <tr>
+            <td>العمارة</td>
+            <td>التصميم والمواد</td>
+            <td>الجمال والبناء</td>
+        </tr>
+
+        <tr>
+            <td>التصوير</td>
+            <td>الكاميرا</td>
+            <td>توثيق اللحظات</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>كيف نُقدّر الفن؟</h2>
+    <p>
+    تقدير الفن يبدأ باحترام الأعمال الفنية وفهم الرسائل التي
+    تحملها، وعدم التقليل من جهود الفنانين أو السخرية من إبداعاتهم.
+    كما يمكننا دعم المواهب الشابة وزيارة المعارض الفنية
+    والاهتمام بالتراث الثقافي.
+    </p>
+
+    <h3>طرق تقدير الفن:</h3>
+    <ul>
+        <li>زيارة المتاحف والمعارض الفنية.</li>
+        <li>تشجيع الفنانين والمبدعين.</li>
+        <li>المحافظة على الأعمال الفنية والتراثية.</li>
+        <li>تعلم مهارات فنية جديدة.</li>
+        <li>احترام اختلاف الأذواق والأساليب الفنية.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>خاتمة</h2>
+    <p>
+    في النهاية، يبقى الفن مرآة تعكس روح الإنسان وحضارته،
+    فهو يمنح الحياة ألواناً ومعاني مختلفة، ويجعلنا نرى الجمال
+    في التفاصيل الصغيرة من حولنا. لذلك علينا أن نقدر الفن
+    ونحافظ عليه وندعم كل من يسعى إلى الإبداع.
+    </p>
+
+    <center>
+        <h3>✨ الفن هو الجمال الذي تصنعه الروح ✨</h3>
+        <button onclick="alert('شكراً لاهتمامك بالفن والجمال 💜')">
+        اضغط هنا
+        </button>
+    </center>
+</section>
+
+</div>
+
+<footer>
+    <p>إعداد وتصميم صفحة: <span>الفن وتقديره</span></p>
+    <p>الجمال يبدأ من عين ترى الإبداع في كل شيء 💜</p>
+</footer>
+
+</body>
+</html>
